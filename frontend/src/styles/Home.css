@@ -1,0 +1,53 @@
+.video-reel {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+}
+
+.video-container {
+  position: relative;
+  height: 100vh;
+  scroll-snap-align: start;
+}
+
+.video {
+  width: 100vw; /* Ensure the video covers the full viewport width */
+  height: 100vh; /* Ensure the video covers the full viewport height */
+  object-fit: cover; /* Maintain aspect ratio and cover the container */
+}
+
+.description {
+  position: absolute; /* Position it above the video */
+  bottom: 70px; /* Place it above the button */
+  left: 20px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #ffffff; /* Ensure text is visible on dark backgrounds */
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8); /* Add shadow for better contrast */
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.visit-store {
+  position: absolute; /* Position it above the video */
+  bottom: 20px; /* Place it at the bottom-left corner */
+  left: 20px;
+  font-size: 18px;
+  color: #ffffff;
+  background: rgba(255, 0, 0, 0.8); /* Add a background color for visibility */
+  border: none;
+  border-radius: 20px; /* Make the button rounded */
+  padding: 10px 20px;
+  cursor: pointer;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8); /* Add shadow for better contrast */
+  transition: background-color 0.3s ease;
+}
+
+.visit-store:hover {
+  background: #ffcc00; /* Change background color on hover */
+  color: #000000; /* Change text color on hover */
+}
